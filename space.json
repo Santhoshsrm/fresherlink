@@ -1,0 +1,8 @@
+{
+  "description": "A LinkedIn-style professional network app only for freshers, with profiles, feed posts, fresher jobs and internships, connections, messages and notifications.",
+  "entry": "client/dist/index.html",
+  "name": "FresherLink",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "fresherlink"
+}

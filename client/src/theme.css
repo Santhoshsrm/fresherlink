@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px; --text-xs--line-height: 16px;
+  --text-sm: 14px; --text-sm--line-height: 20px;
+  --text-base: 16px; --text-base--line-height: 24px;
+  --text-lg: 18px; --text-lg--line-height: 28px;
+  --text-xl: 20px; --text-xl--line-height: 28px;
+  --text-2xl: 24px; --text-2xl--line-height: 32px;
+  --text-3xl: 30px; --text-3xl--line-height: 36px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #f4f6f8;
+  --surface: #ffffff;
+  --surface2: #eef3f8;
+  --text: #191919;
+  --dim: #5f6b7a;
+  --border: #dde3ea;
+  --accent: #0a66c2;
+  --accent-dark: #004182;
+  --green: #16a34a;
+  --green-bg: #dcfce7;
+  --on-accent: #ffffff;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface2);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0e141b; --surface: #17222d; --surface2: #1e2c3a;
+    --text: #eef4fa; --dim: #9db0c3; --border: #2b3d4f;
+    --accent: #3d9be9; --accent-dark: #7cc0f5; --green: #4ade80; --green-bg: #14351f;
+    --on-accent: #06283f;
+  }
+}
+body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+.font-display { font-family: "Plus Jakarta Sans", system-ui, sans-serif; }
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
+}
